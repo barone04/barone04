@@ -18,10 +18,9 @@
 
 - 🎓 Student @ **VNU University of Science**, Hanoi
 - 🔬 Independent AI researcher since **05.09.2025**
-- 🗜️ Obsessed with **pruning, quantization, distillation**
+- 🗜️ Obsessed with **pruning, quantization, distillation, world model**
 - 🐟 Shrinking detectors to run on **edge devices**
-- 🤖 Building with **LLM agents, RAG & Text2SQL**
-- ⚡ Playing with **Kafka + Spark** streams for fun
+- 🤖 Building with **Agent system, LLMs, RAG & Text2SQL**
 - 💸 Research funding: **0 VND/month**. Powered by ☕ and curiosity
 - 🎯 Goal: first paper at an **A\*** conference
 
@@ -58,7 +57,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=barone04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8E2DE2&include_all_commits=true&count_private=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=barone04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8E2DE2&count_private=true" alt="stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barone04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" alt="top langs"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=barone04&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8E2DE2&currStreakLabel=A78BFA" alt="streak"/>
