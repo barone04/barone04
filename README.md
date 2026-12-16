@@ -5,7 +5,6 @@
 <a href="https://github.com/barone04"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=A78BFA&center=true&vCenter=true&random=false&width=640&lines=%F0%9F%97%9C%EF%B8%8F+Making+big+models+small+and+fast;%F0%9F%91%81%EF%B8%8F+Computer+Vision+%C2%B7+Edge+AI;%F0%9F%93%9D+NLP+%C2%B7+LLM+Agents+%C2%B7+RAG;%E2%9A%A1+Big+Data+in+real+time;%F0%9F%8E%AF+Chasing+my+first+A*+paper..." alt="typing"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=barone04&label=Profile%20views&color=A78BFA&style=for-the-badge" alt="views"/>
-<a href="https://github.com/barone04?tab=followers"><img src="https://img.shields.io/github/followers/barone04?label=Followers&style=for-the-badge&color=8E2DE2&logo=github" alt="followers"/></a>
 <a href="https://github.com/barone04?tab=repositories"><img src="https://img.shields.io/github/stars/barone04?label=Stars&style=for-the-badge&color=2575fc&logo=github" alt="stars"/></a>
 
 </div>
